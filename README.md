@@ -44,95 +44,9 @@ YOLOv8 comes bundled with the following pre-trained models:
 
 * <strong>**Libraries Installation: Go to Terminal in windows > pip install package_name==version**</strong>
 
-<h2>Documentation:</h2>
+ 
 
-* Documentation Link: [Click Here](https://drive.google.com/drive/folders/1o_dnP3Hs1WSbIQcwozzGhLoHEcJdLK1r)
-
-
-<h2>Screenshots:</h2>
-
-<h3>Sample-1:</h3>
-
-![Screenshot (1538)](https://github.com/DebajyotiTalukder2001/Traffic-Monitoring-System/assets/136104351/7ebae89c-f123-4ab6-b41d-b481f293b58f)
-
-![Screenshot (1506)](https://github.com/DebajyotiTalukder2001/Traffic-Monitoring-System/assets/136104351/5731148b-e468-4e04-b92f-c7f1e571bf59)
-
-
-![Screenshot (1508)](https://github.com/DebajyotiTalukder2001/Traffic-Monitoring-System/assets/136104351/f212dfc5-ed14-4828-bb6d-03da8e8c9d77)
-
-
-
-![Screenshot (1541)](https://github.com/DebajyotiTalukder2001/Traffic-Monitoring-System/assets/136104351/5d3a67c9-c2a5-4a8c-9ce9-93184e51c895)
-
-
-
-![1](https://github.com/DebajyotiTalukder2001/Traffic-Monitoring-System/assets/136104351/3151a5f0-45a2-4355-bd19-ff2e6fb4660b)
-
-
-
-![Screenshot (1511)](https://github.com/DebajyotiTalukder2001/Traffic-Monitoring-System/assets/136104351/a4232869-0362-44e6-b584-c603b44c46c2)
-
-
-![Screenshot (1514)](https://github.com/DebajyotiTalukder2001/Traffic-Monitoring-System/assets/136104351/6efc8740-170a-416b-bdd2-ec71eb4420f7)
-
-
-
-![Screenshot (1516)](https://github.com/DebajyotiTalukder2001/Traffic-Monitoring-System/assets/136104351/2509f7fa-624b-4e18-9727-141f76ec18e1)
-
-
-<h3>Sample-2:</h3>
-
-
-![Screenshot (1517)](https://github.com/DebajyotiTalukder2001/Traffic-Monitoring-System/assets/136104351/54ea1661-128e-4d10-a02f-e026e9f368ca)
-
-
-
-![Screenshot (1518)](https://github.com/DebajyotiTalukder2001/Traffic-Monitoring-System/assets/136104351/e285a9ea-5071-4c14-863b-36880ae6e315)
-
-
-![2](https://github.com/DebajyotiTalukder2001/Traffic-Monitoring-System/assets/136104351/8d081907-3560-4873-ba35-6c7f7ca92de1)
-
-
-![Screenshot (1528)](https://github.com/DebajyotiTalukder2001/Traffic-Monitoring-System/assets/136104351/85587377-1748-46ed-ad6f-dbe740a93310)
-
-
-
-![Screenshot (1531)](https://github.com/DebajyotiTalukder2001/Traffic-Monitoring-System/assets/136104351/29e67f2e-9e08-4097-a916-46bbe7dd56fd)
-
-
-![Screenshot (1532)](https://github.com/DebajyotiTalukder2001/Traffic-Monitoring-System/assets/136104351/45ac7529-7d81-405c-aec1-b5f19764cedc)
-
-
-![1](https://github.com/DebajyotiTalukder2001/Traffic-Monitoring-System/assets/136104351/50177c38-1b4f-4e10-8af9-2a9f93860069)
-
-
-<h3>Sample-3:</h3>
-
-![Screenshot (1501)](https://github.com/DebajyotiTalukder2001/Traffic-Monitoring-System/assets/136104351/5b2def4b-f024-48db-955e-e59025f7d6cd)
-
-
-
-
-![Screenshot (1497)](https://github.com/DebajyotiTalukder2001/Traffic-Monitoring-System/assets/136104351/c97147f3-b7cd-4de9-8c6b-2bd590f10463)
-
-
-
-
-![Screenshot (1503)](https://github.com/DebajyotiTalukder2001/Traffic-Monitoring-System/assets/136104351/d5136072-f88f-4560-bf0b-03feb8ee896d)
-
-
-
-
-
-![Screenshot (1499)](https://github.com/DebajyotiTalukder2001/Traffic-Monitoring-System/assets/136104351/a25b92a7-829f-42aa-82fe-8d96c45950d4)
-
-
-
-
-
-
-
-
+ 
 
 
 
